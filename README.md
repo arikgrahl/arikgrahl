@@ -1,11 +1,18 @@
 # Hi!
 
-I am a Berlin-based DevOps engineer with more than 10 years of experience in full-stack development and operation of infrastructure on bare metal.
-I have experience with Ruby on Rails and Vue.js and am currently developing Golang applications, which are close to Kubernetes and other technologies from the cloud native environment.
+I am a Staff Software Systems Architect living between Berlin and Barcelona having more than 15 years of experience in full-stack development and operation of infrastructure on bare metal.
+
+At the moment I mainly design cloud native systems and develop Golang applications close to Kubernetes. Furthermore, I am excited about everything evolving around Nix(OS) and enjoy contributing to Nixpkgs.
+
+## Talks
+
+Occasionally, I am giving [talks](https://www.arik-grahl.de/talks) at conferences about various topics.
 
 ## Contact
 
-- ✉️ [mail@arik-grahl.de](mailto:mail@arik-grahl.de)
+If you want to reach out, feel free to contact me.
+
+- ✉️ [github@arik-grahl.de](mailto:github@arik-grahl.de)
 - 🦊 [gitlab.com/arik.grahl](https://gitlab.com/arik.grahl)
 - 🐙 [github.com/arikgrahl](https://github.com/arikgrahl)
 - 👔 [linkedin.com/in/arikgrahl](linkedin.com/in/arikgrahl)
