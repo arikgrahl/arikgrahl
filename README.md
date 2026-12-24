@@ -15,7 +15,7 @@ If you want to reach out, feel free to contact me.
 - ✉️ [github@arik-grahl.de](mailto:github@arik-grahl.de)
 - 🦊 [gitlab.com/arik.grahl](https://gitlab.com/arik.grahl)
 - 🐙 [github.com/arikgrahl](https://github.com/arikgrahl)
-- 👔 [linkedin.com/in/arikgrahl](linkedin.com/in/arikgrahl)
+- 👔 [linkedin.com/in/arikgrahl](https://linkedin.com/in/arikgrahl)
 - 🦣 [chaos.social/@arikgrahl](https://chaos.social/@arikgrahl)
 
 ### PGP
